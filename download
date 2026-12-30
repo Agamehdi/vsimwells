@@ -1,0 +1,8 @@
+# simulation inputs stay out of the repository
+*.csv
+*.csv.gz
+*.parquet
+*.zip
+*.xlsx
+custom_columns*.json
+__pycache__/
